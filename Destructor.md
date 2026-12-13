@@ -21,9 +21,13 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+<img width="577" height="425" alt="image" src="https://github.com/user-attachments/assets/9bf60f24-3fac-4f19-a3cc-298483664a81" />
+
 
 ## 🧪 Output
+<img width="596" height="272" alt="image" src="https://github.com/user-attachments/assets/62fd28f6-054c-466a-8be8-4282d9d50cb6" />
+
 
 ## Result
+The program was executed successfully. A class with a constructor and destructor was implemented, where the constructor initializes and displays the status, and the destructor is automatically invoked when the object is deleted
 
