@@ -26,7 +26,15 @@ To write a Python program that uses multilevel inheritance to get and display a 
    - Print all details using class methods.
 
 ## Program
-Add code here
+<img width="760" height="637" alt="image" src="https://github.com/user-attachments/assets/ccbd25e0-b482-49d8-b898-5538cd818a28" />
+
 
 ## Sample Output
+<img width="707" height="230" alt="image" src="https://github.com/user-attachments/assets/f4d37723-7708-4c5d-9afc-c965cdc06c70" />
+
+Result
+Thus the program that uses multilevel inheritance to get and display a person’s name, age, and location executed successfully.
+
+
+
 
